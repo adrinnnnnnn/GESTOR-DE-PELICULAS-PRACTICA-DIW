@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Dune: Parte Dos",
+    "genre": "Ciencia ficción",
+    "year": 2024,
+    "director": "Denis Villeneuve",
+    "description": "Paul Atreides se une a los Fremen para vengarse de los Harkonnen mientras intenta evitar un futuro terrible que solo él puede ver.",
+    "poster": "https://placehold.co/300x450/1f2a44/ffffff?text=Dune+Parte+Dos"
+  },
+  {
+    "id": 2,
+    "title": "Cónclave",
+    "genre": "Thriller",
+    "year": 2024,
+    "director": "Edward Berger",
+    "description": "Tras la muerte del papa, el cardenal Lawrence dirige la elección del sucesor y descubre secretos que pueden cambiar el resultado.",
+    "poster": "https://placehold.co/300x450/1f2a44/ffffff?text=Conclave"
+  },
+  {
+    "id": 3,
+    "title": "Flow",
+    "genre": "Animación",
+    "year": 2024,
+    "director": "Gints Zilbalodis",
+    "description": "Un gato solitario sobrevive a una gran inundación a bordo de un barco junto a otros animales con los que tendrá que aprender a convivir.",
+    "poster": "https://placehold.co/300x450/1f2a44/ffffff?text=Flow"
+  },
+  {
+    "id": 4,
+    "title": "Anora",
+    "genre": "Drama",
+    "year": 2024,
+    "director": "Sean Baker",
+    "description": "Una joven de Brooklyn se casa por impulso con el hijo de un oligarca ruso, y la familia de él viaja a Nueva York para anular la boda.",
+    "poster": "https://placehold.co/300x450/1f2a44/ffffff?text=Anora"
+  },
+  {
+    "id": 5,
+    "title": "Los pecadores",
+    "genre": "Terror",
+    "year": 2025,
+    "director": "Ryan Coogler",
+    "description": "Dos hermanos gemelos vuelven a su pueblo de Misisipi para empezar de cero y acaban enfrentándose a un mal sobrenatural.",
+    "poster": "https://placehold.co/300x450/1f2a44/ffffff?text=Los+pecadores"
+  },
+  {
+    "id": 6,
+    "title": "Wicked",
+    "genre": "Musical",
+    "year": 2024,
+    "director": "Jon M. Chu",
+    "description": "La historia de Elphaba y Glinda en la universidad de Shiz, mucho antes de convertirse en las brujas de Oz.",
+    "poster": "https://placehold.co/300x450/1f2a44/ffffff?text=Wicked"
+  }
+]
