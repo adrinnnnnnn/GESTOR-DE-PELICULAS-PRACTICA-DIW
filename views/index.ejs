@@ -16,72 +16,20 @@
 <section class="movies">
   <h2>Películas recientes</h2>
   <div class="movies-list">
-    <article class="movie-card">
-      <div class="movie-poster">
-        <img src="https://placehold.co/300x450/1f2a44/ffffff?text=Dune+Parte+Dos" alt="Cartel de Dune: Parte Dos">
-        <span class="movie-genre">Ciencia ficción</span>
-      </div>
-      <div class="movie-info">
-        <h3>Dune: Parte Dos</h3>
-        <p class="movie-year">2024</p>
-        <p class="movie-director">Dirigida por Denis Villeneuve</p>
-      </div>
-    </article>
-    <article class="movie-card">
-      <div class="movie-poster">
-        <img src="https://placehold.co/300x450/1f2a44/ffffff?text=Conclave" alt="Cartel de Cónclave">
-        <span class="movie-genre">Thriller</span>
-      </div>
-      <div class="movie-info">
-        <h3>Cónclave</h3>
-        <p class="movie-year">2024</p>
-        <p class="movie-director">Dirigida por Edward Berger</p>
-      </div>
-    </article>
-    <article class="movie-card">
-      <div class="movie-poster">
-        <img src="https://placehold.co/300x450/1f2a44/ffffff?text=Flow" alt="Cartel de Flow">
-        <span class="movie-genre">Animación</span>
-      </div>
-      <div class="movie-info">
-        <h3>Flow</h3>
-        <p class="movie-year">2024</p>
-        <p class="movie-director">Dirigida por Gints Zilbalodis</p>
-      </div>
-    </article>
-    <article class="movie-card">
-      <div class="movie-poster">
-        <img src="https://placehold.co/300x450/1f2a44/ffffff?text=Anora" alt="Cartel de Anora">
-        <span class="movie-genre">Drama</span>
-      </div>
-      <div class="movie-info">
-        <h3>Anora</h3>
-        <p class="movie-year">2024</p>
-        <p class="movie-director">Dirigida por Sean Baker</p>
-      </div>
-    </article>
-    <article class="movie-card">
-      <div class="movie-poster">
-        <img src="https://placehold.co/300x450/1f2a44/ffffff?text=Los+pecadores" alt="Cartel de Los pecadores">
-        <span class="movie-genre">Terror</span>
-      </div>
-      <div class="movie-info">
-        <h3>Los pecadores</h3>
-        <p class="movie-year">2025</p>
-        <p class="movie-director">Dirigida por Ryan Coogler</p>
-      </div>
-    </article>
-    <article class="movie-card">
-      <div class="movie-poster">
-        <img src="https://placehold.co/300x450/1f2a44/ffffff?text=Wicked" alt="Cartel de Wicked">
-        <span class="movie-genre">Musical</span>
-      </div>
-      <div class="movie-info">
-        <h3>Wicked</h3>
-        <p class="movie-year">2024</p>
-        <p class="movie-director">Dirigida por Jon M. Chu</p>
-      </div>
-    </article>
+    <!-- Se repite una tarjeta por cada película del JSON -->
+    <% for (const movie of movies) { %>
+      <article class="movie-card">
+        <div class="movie-poster">
+          <img src="<%= movie.poster %>" alt="Cartel de <%= movie.title %>">
+          <span class="movie-genre"><%= movie.genre %></span>
+        </div>
+        <div class="movie-info">
+          <h3><%= movie.title %></h3>
+          <p class="movie-year"><%= movie.year %></p>
+          <p class="movie-director">Dirigida por <%= movie.director %></p>
+        </div>
+      </article>
+    <% } %>
   </div>
 </section>
 

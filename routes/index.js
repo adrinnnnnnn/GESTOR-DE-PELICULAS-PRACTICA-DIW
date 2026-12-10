@@ -1,9 +1,13 @@
 var express = require('express');
 var router = express.Router();
 
+const dataProvider = require('../services/dataProvider');
+
 /* Página inicial */
 router.get('/', function(req, res, next) {
-  res.render('index', { title: 'Inicio' });
+
+  const movies = dataProvider.getAllMovies();
+  res.render('index', { title: 'Inicio', movies: movies });
 });
 
 /* Página de login */
