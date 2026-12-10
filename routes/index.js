@@ -63,5 +63,26 @@ router.get('/copias', requireLogin, function(req, res, next) {
   });
 });
 
+/* Detalle de una película (solo con sesión iniciada) */
+router.get('/pelicula/:id', requireLogin, function(req, res, next) {
+  // El id llega en la URL: /pelicula/2 -> req.params.id vale "2"
+  const movie = dataProvider.getMovieById(req.params.id);
+
+  // Si la película no existe, se pasa al manejador de errores 404 de app.js
+  if (movie === null) {
+    return next();
+  }
+
+  // Solo las copias del usuario de la sesión
+  const copies = dataProvider.getUserCopiesOfMovie(req.session.user.username, movie.id);
+
+  res.render('movie', {
+    title: movie.title,
+    movie: movie,
+    copies: copies,
+    statusNames: statusNames
+  });
+});
+
 module.exports = router;
 

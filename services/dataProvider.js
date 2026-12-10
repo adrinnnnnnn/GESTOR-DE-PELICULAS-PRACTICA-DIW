@@ -49,9 +49,23 @@ function getCopiesByUser(username) {
   return copies;
 }
 
+// Devuelve las copias que tiene un usuario de una película concreta
+function getUserCopiesOfMovie(username, movieId) {
+  const result = [];
+
+  for (const copy of getCopiesByUser(username)) {
+    if (copy.movie.id === Number(movieId)) {
+      result.push(copy);
+    }
+  }
+
+  return result;
+}
+
 module.exports = {
   getAllMovies,
   getMovieById,
   validateUser,
-  getCopiesByUser
+  getCopiesByUser,
+  getUserCopiesOfMovie
 };

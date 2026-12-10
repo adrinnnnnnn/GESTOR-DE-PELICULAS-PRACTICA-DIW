@@ -1,0 +1,40 @@
+<%- include('partials/header') %>
+
+<article class="movie-detail">
+  <img class="movie-detail-poster" src="<%= movie.poster %>" alt="Cartel de <%= movie.title %>">
+
+  <div class="movie-detail-info">
+    <h1><%= movie.title %></h1>
+
+    <!-- Datos de la película -->
+    <dl>
+      <dt>Género</dt>
+      <dd><%= movie.genre %></dd>
+      <dt>Año</dt>
+      <dd><%= movie.year %></dd>
+      <dt>Director</dt>
+      <dd><%= movie.director %></dd>
+    </dl>
+
+    <h2>Descripción</h2>
+    <p><%= movie.description %></p>
+
+    <h2>Mis copias de esta película</h2>
+    <% if (copies.length === 0) { %>
+      <p>No tienes ninguna copia de esta película.</p>
+    <% } else { %>
+      <ul class="copy-list">
+        <% for (const copy of copies) { %>
+          <li>
+            <span><%= copy.format %></span>
+            <span class="copy-status status-<%= copy.status %>"><%= statusNames[copy.status] %></span>
+          </li>
+        <% } %>
+      </ul>
+    <% } %>
+
+    <a href="/copias" class="back-link">&larr; Volver a mis copias</a>
+  </div>
+</article>
+
+<%- include('partials/footer') %>

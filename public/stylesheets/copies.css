@@ -14,7 +14,8 @@
 }
 
 /* Etiqueta con el estado de la copia */
-.movie-info .copy-status {
+.movie-info .copy-status,
+.copy-list .copy-status {
   display: inline-block;
   margin-top: 0.5rem;
   padding: 0.2rem 0.6rem;
