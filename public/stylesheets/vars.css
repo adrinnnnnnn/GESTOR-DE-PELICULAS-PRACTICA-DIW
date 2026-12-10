@@ -7,4 +7,6 @@
   --link-color: #0b6bcb;
   --title-font: Arial, Helvetica, sans-serif;
   --background-color-success: #dff3e3;
+  --background-color-error: #fde2e2;
+  --text-color-error: #a12622;
 }
