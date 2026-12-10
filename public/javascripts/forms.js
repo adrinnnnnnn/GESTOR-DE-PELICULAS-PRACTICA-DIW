@@ -1,11 +1,11 @@
-// Simula el envío del formulario (todavía no hay backend)
-var formulario = document.querySelector('form');
-var mensaje = document.querySelector('.message');
+// Simula el envío del formulario de contacto (el contacto no tiene backend)
+const contactForm = document.getElementById('contact-form');
+const contactMessage = document.getElementById('contact-message');
 
-if (formulario) {
-  formulario.addEventListener('submit', function (event) {
+// Solo se ejecuta en la página que tiene el formulario de contacto
+if (contactForm) {
+  contactForm.addEventListener('submit', function (event) {
     event.preventDefault();
-    mensaje.hidden = false;
-    formulario.reset();
+    contactMessage.classList.add('visible');
   });
 }

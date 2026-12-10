@@ -36,8 +36,14 @@
     cursor: pointer;
   }
   
+  /* Mensaje de confirmación: oculto hasta que se envía el formulario */
   .message {
-    background-color: #dff3e3;
+    display: none;
+    background-color: var(--background-color-success);
     padding: 0.75rem;
     border-radius: 0.3rem;
+  }
+
+  .message.visible {
+    display: block;
   }
