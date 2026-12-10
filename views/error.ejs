@@ -1,3 +1,17 @@
-<h1><%= message %></h1>
-<h2><%= error.status %></h2>
-<pre><%= error.stack %></pre>
+<%- include('partials/header') %>
+
+<section class="error-page">
+  <p class="error-code"><%= status %></p>
+
+  <% if (status === 404) { %>
+    <h1>Página no encontrada</h1>
+    <p>La página que buscas no existe o ha cambiado de dirección.</p>
+  <% } else { %>
+    <h1>Algo ha fallado</h1>
+    <p>Ha ocurrido un error inesperado. Inténtalo de nuevo más tarde.</p>
+  <% } %>
+
+  <a href="/" class="button-link">Volver al inicio</a>
+</section>
+
+<%- include('partials/footer') %>
