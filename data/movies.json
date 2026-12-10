@@ -6,7 +6,7 @@
     "year": 2024,
     "director": "Denis Villeneuve",
     "description": "Paul Atreides se une a los Fremen para vengarse de los Harkonnen mientras intenta evitar un futuro terrible que solo él puede ver.",
-    "poster": "images/posters/dune-parte-2.webp"
+    "poster": "/images/posters/dune-parte-2.webp"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "year": 2024,
     "director": "Edward Berger",
     "description": "Tras la muerte del papa, el cardenal Lawrence dirige la elección del sucesor y descubre secretos que pueden cambiar el resultado.",
-    "poster": "images/posters/conclave.webp"
+    "poster": "/images/posters/conclave.webp"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "year": 2024,
     "director": "Gints Zilbalodis",
     "description": "Un gato solitario sobrevive a una gran inundación a bordo de un barco junto a otros animales con los que tendrá que aprender a convivir.",
-    "poster": "images/posters/flow.webp"
+    "poster": "/images/posters/flow.webp"
   },
   {
     "id": 4,
@@ -42,7 +42,7 @@
     "year": 2025,
     "director": "Ryan Coogler",
     "description": "Dos hermanos gemelos vuelven a su pueblo de Misisipi para empezar de cero y acaban enfrentándose a un mal sobrenatural.",
-    "poster": "images/posters/los-pecadores.webp"
+    "poster": "/images/posters/los-pecadores.webp"
   },
   {
     "id": 6,
@@ -51,6 +51,6 @@
     "year": 2024,
     "director": "Jon M. Chu",
     "description": "La historia de Elphaba y Glinda en la universidad de Shiz, mucho antes de convertirse en las brujas de Oz.",
-    "poster": "images/posters/wicked.webp"
+    "poster": "/images/posters/wicked.webp"
   }
 ]
