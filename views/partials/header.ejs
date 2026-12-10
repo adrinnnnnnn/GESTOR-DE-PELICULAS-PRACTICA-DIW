@@ -24,8 +24,18 @@
       </a>
       <nav>
         <a href="/">Inicio</a>
-        <a href="/login">Login</a>
+        <% if (user) { %>
+          <a href="/copias">Mis copias</a>
+        <% } else { %>
+          <a href="/login">Login</a>
+        <% } %>
         <a href="/contacto">Contacto</a>
+        <% if (user) { %>
+          <span class="nav-user"><%= user.username %></span>
+          <form action="/logout" method="POST" class="logout-form">
+            <button type="submit" class="logout-button">Cerrar sesión</button>
+          </form>
+        <% } %>
       </nav>
     </header>
 

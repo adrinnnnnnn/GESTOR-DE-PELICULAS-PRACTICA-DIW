@@ -20,7 +20,6 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
-
 // Sesiones: guardan qué usuario ha iniciado sesión
 app.use(session({
   secret: process.env.SESSION_SECRET || 'secreto-de-desarrollo',
@@ -28,10 +27,14 @@ app.use(session({
   saveUninitialized: false
 }));
 
+// Deja el usuario de la sesión disponible en todas las vistas (para el menú)
+app.use(function(req, res, next) {
+  res.locals.user = req.session.user;
+  next();
+});
+
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
-
-
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {

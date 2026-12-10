@@ -44,6 +44,14 @@ router.post('/login', function(req, res, next) {
   res.redirect('/copias');
 });
 
+/* Cerrar sesión */
+router.post('/logout', function(req, res, next) {
+  // Se borra la sesión y se vuelve al inicio
+  req.session.destroy(function() {
+    res.redirect('/');
+  });
+});
+
 /* Página de contacto */
 router.get('/contacto', function(req, res, next) {
   res.render('contact', { title: 'Contacto' });

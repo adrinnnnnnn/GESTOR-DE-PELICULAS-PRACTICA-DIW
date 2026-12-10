@@ -8,7 +8,11 @@
     tu colección y consultar los detalles de cada copia.
   </p>
   <div class="hero-links">
-    <a href="/login" class="button">Iniciar sesión</a>
+    <% if (user) { %>
+      <a href="/copias" class="button">Ver mis copias</a>
+    <% } else { %>
+      <a href="/login" class="button">Iniciar sesión</a>
+    <% } %>
     <a href="/contacto" class="button button-secondary">Contacto</a>
   </div>
 </section>
