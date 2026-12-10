@@ -60,6 +60,7 @@
     flex-grow: 1;
   }
   
+  .movie-info h2,
   .movie-info h3 {
     margin: 0 0 0.3rem 0;
     font-size: 1.15rem;

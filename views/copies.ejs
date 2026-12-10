@@ -1,0 +1,30 @@
+<%- include('partials/header') %>
+
+<section class="movies">
+  <h1>Mis copias</h1>
+  <p>Hola, <%= username %>. Estas son las copias que tienes en tu colección.</p>
+
+  <% if (copies.length === 0) { %>
+    <p>Todavía no tienes copias en tu colección.</p>
+  <% } else { %>
+    <div class="movies-list">
+      <!-- Una tarjeta por cada copia del usuario -->
+      <% for (const copy of copies) { %>
+        <article class="movie-card">
+          <div class="movie-poster">
+            <img src="<%= copy.movie.poster %>" alt="Cartel de <%= copy.movie.title %>">
+            <span class="movie-genre"><%= copy.movie.genre %></span>
+          </div>
+          <div class="movie-info">
+            <h2><a href="/pelicula/<%= copy.movie.id %>"><%= copy.movie.title %></a></h2>
+            <p class="movie-year"><%= copy.movie.year %></p>
+            <p class="copy-format">Formato: <%= copy.format %></p>
+            <p class="copy-status status-<%= copy.status %>"><%= statusNames[copy.status] %></p>
+          </div>
+        </article>
+      <% } %>
+    </div>
+  <% } %>
+</section>
+
+<%- include('partials/footer') %>

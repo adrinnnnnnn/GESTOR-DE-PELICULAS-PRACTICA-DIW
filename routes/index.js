@@ -2,6 +2,16 @@ var express = require('express');
 var router = express.Router();
 // Módulo que da acceso a los datos
 const dataProvider = require('../services/dataProvider');
+// Middleware que exige haber iniciado sesión
+const requireLogin = require('../middlewares/auth');
+
+// Texto en español de cada estado de las copias
+const statusNames = {
+  fine: 'Buen estado',
+  damaged: 'Dañada',
+  lost: 'Perdida'
+};
+
 
 /* Página inicial */
 router.get('/', function(req, res, next) {
@@ -31,7 +41,7 @@ router.post('/login', function(req, res, next) {
 
   // Si coinciden, se guarda el usuario en la sesión
   req.session.user = user;
-  res.redirect('/');
+  res.redirect('/copias');
 });
 
 /* Página de contacto */
@@ -39,4 +49,19 @@ router.get('/contacto', function(req, res, next) {
   res.render('contact', { title: 'Contacto' });
 });
 
+/* Mis copias (solo con sesión iniciada) */
+router.get('/copias', requireLogin, function(req, res, next) {
+  // Solo se piden las copias del usuario de la sesión
+  const username = req.session.user.username;
+  const copies = dataProvider.getCopiesByUser(username);
+
+  res.render('copies', {
+    title: 'Mis copias',
+    username: username,
+    copies: copies,
+    statusNames: statusNames
+  });
+});
+
 module.exports = router;
+

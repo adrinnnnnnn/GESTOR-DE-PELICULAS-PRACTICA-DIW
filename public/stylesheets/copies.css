@@ -1,0 +1,36 @@
+/* Título de la tarjeta: enlace al detalle de la película */
+.movie-info a {
+  color: var(--background-color-dark);
+  text-decoration: none;
+}
+
+.movie-info a:hover,
+.movie-info a:focus-visible {
+  text-decoration: underline;
+}
+
+.movie-info .copy-format {
+  margin-top: 0.5rem;
+}
+
+/* Etiqueta con el estado de la copia */
+.movie-info .copy-status {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+  font-weight: bold;
+}
+
+.status-fine {
+  background-color: var(--background-color-success);
+}
+
+.status-damaged {
+  background-color: var(--background-color-accent);
+}
+
+.status-lost {
+  background-color: var(--background-color-error);
+  color: var(--text-color-error);
+}
